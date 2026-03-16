@@ -15,6 +15,7 @@ module "common" {
   os_version = var.os_version
   vm_os_sku = var.vm_os_sku
   vm_os_offer = var.vm_os_offer
+  vm_os_version = var.vm_os_version
   authentication_type = var.authentication_type
   serial_console_password_hash = var.serial_console_password_hash
   maintenance_mode_password_hash = var.maintenance_mode_password_hash

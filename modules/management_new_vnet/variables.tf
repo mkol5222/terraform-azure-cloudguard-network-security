@@ -1,3 +1,10 @@
+
+variable "vm_os_version" {
+  description = "The version of the image that you want to deploy. "
+  type        = string
+  default     = "latest"
+}
+
 //********************** Basic Configuration Variables **************************//
 variable "mgmt_name" {
   description = "Management name"
